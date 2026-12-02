@@ -108,9 +108,13 @@ apps' 180-day session is only safe with the token in the system's vault.
 becomes three rules drifting apart. So every guard lives in the API, and the
 apps show the sentence it sends back.
 
-**Every piece of content for its audience.** Polls, events, readings, highlights
-and notices can be for everyone or for one house, group or plan. Whoever is
-outside the audience simply doesn't see it, and the team sees everything.
+**Every piece of content for its audience, and readings open to all.** Polls,
+events, highlights and notices can be for everyone or for one house, group or
+plan: whoever is outside the audience simply doesn't see it, and the team sees
+everything. Readings are the opposite, on purpose: they stay visible to the whole
+community, so anyone, especially newcomers, can follow the reviews, add the book
+to their shelf and keep up with the schedule. A reading's group only decides who
+takes part in its decisions and rewards.
 
 **Three ways to support, one record.** On the web, support goes through Stripe;
 in the apps, through the App Store's and Google Play's own purchase flows. The

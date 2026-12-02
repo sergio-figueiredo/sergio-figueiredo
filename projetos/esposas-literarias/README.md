@@ -110,9 +110,13 @@ cofre do sistema.
 vira três regras que divergem. Por isso todas as travas vivem na API, e as apps
 mostram a frase que ela devolve.
 
-**Cada conteúdo para o seu público.** Votações, eventos, leituras, destaques e
-avisos podem ser para todas ou só para uma casa, um grupo ou um plano. Quem não
-faz parte simplesmente não vê, e a equipe vê tudo.
+**Cada conteúdo para o seu público, e as leituras abertas a todas.** Votações,
+eventos, destaques e avisos podem ser para todas ou só para uma casa, um grupo
+ou um plano: quem não faz parte simplesmente não vê, e a equipe vê tudo. As
+leituras são o contrário, de propósito: ficam à vista de toda a comunidade, para
+qualquer pessoa, sobretudo quem acabou de chegar, acompanhar as resenhas, pôr o
+livro na estante e seguir o cronograma. O grupo da leitura só decide quem
+participa das decisões e das recompensas dela.
 
 **Três formas de apoiar, um só registro.** No site, o apoio passa pelo Stripe;
 nos apps, pela compra da própria App Store e da Google Play. A API confirma as
