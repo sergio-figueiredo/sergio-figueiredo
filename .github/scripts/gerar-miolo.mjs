@@ -99,16 +99,19 @@ function titulo(texto) {
 
 const CARTOES = [
   {
+    ficheiro: 'projeto-esposas-literarias',
     cor: '#C9A227', titulo: 'Esposas Literárias', etiqueta: 'LIVE',
-    texto: 'A book club platform with over 400 readers. A Cloudflare Worker on D1, and three apps that consume it: native iPhone, native Android and the web app.',
+    texto: 'A book club platform with over 500 readers. A Cloudflare Worker on D1, and three apps that consume it: native iPhone, native Android and the web app.',
     chips: ['Swift', 'Kotlin', 'JS', 'Cloudflare'],
   },
   {
+    ficheiro: 'projeto-homelab',
     cor: '#844FBA', titulo: 'homelab', etiqueta: 'PUBLIC',
     texto: 'A single Proxmox node, all in Git: OpenShift SNO, Kafka, GPU passthrough, VLANs and GitOps. If a machine can\'t be rebuilt from the repo, it doesn\'t count.',
     chips: ['Proxmox', 'OpenTofu', 'Ansible'],
   },
   {
+    ficheiro: 'projeto-red-hat',
     cor: '#EE0000', titulo: 'Red Hat · AD221 · DO288 · DO180', etiqueta: 'LABS',
     texto: 'Cloud-native integration with Red Hat Fuse, plus the apps from the OpenShift courses.',
     chips: ['Fuse', 'OpenShift', 'Camel'],
@@ -184,6 +187,20 @@ const projetos = `<svg xmlns="http://www.w3.org/2000/svg" width="${L}" height="$
 ${CARTOES.map((_, i) => `    <clipPath id="m${i}"><rect width="${LC}" height="${AC}" rx="12"/></clipPath>`).join('\n')}
   </defs>
 ${CARTOES.map((c, i) => cartao(c, AC, i * (LC + GAP), i)).join('\n')}
+</svg>
+`;
+
+/*  ── UM CARTÃO POR IMAGEM, TAMBÉM ──────────────────────────────
+    No README cada cartão é um link (o da Esposas Literárias abre o
+    README dela), e um link no GitHub só abraça uma imagem inteira. O
+    `projetos.svg` com os três continua a sair, para quem o usar. */
+const cartaoSozinho = (c) => `<svg xmlns="http://www.w3.org/2000/svg" width="${LC}" height="${AC}"
+     viewBox="0 0 ${LC} ${AC}" role="img" aria-label="${esc(`${c.titulo}: ${c.texto}`)}">
+  <title>${esc(c.titulo)}</title>
+  <defs>
+    <clipPath id="m0"><rect width="${LC}" height="${AC}" rx="12"/></clipPath>
+  </defs>
+${cartao(c, AC, 0, 0)}
 </svg>
 `;
 
@@ -292,6 +309,7 @@ for (const [nome, texto] of TITULOS) {
   await writeFile(`${SAIDA}/titulo-${nome}.svg`, titulo(texto), 'utf8');
 }
 await writeFile(`${SAIDA}/projetos.svg`, projetos, 'utf8');
+for (const c of CARTOES) await writeFile(`${SAIDA}/${c.ficheiro}.svg`, cartaoSozinho(c), 'utf8');
 await writeFile(`${SAIDA}/certificacoes.svg`, certs, 'utf8');
 for (const c of CONTACTOS) {
   await writeFile(`${SAIDA}/${c.ficheiro}.svg`, contacto(c), 'utf8');

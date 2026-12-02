@@ -16,10 +16,19 @@
 
 <img alt="What I'm building" src="https://raw.githubusercontent.com/sergio-figueiredo/sergio-figueiredo/output/titulo-projetos.svg"/>
 
-<img alt="Esposas Literárias, live — a book club platform: a Cloudflare Worker on D1, a native iPhone app, a native Android app and a web app. homelab — Proxmox with infrastructure as code, OpenShift, Kafka and GitOps. Red Hat AD221, DO288 and DO180 — cloud-native integration and OpenShift."
-     src="https://raw.githubusercontent.com/sergio-figueiredo/sergio-figueiredo/output/projetos.svg"/>
+<p>
+<a href="https://github.com/sergio-figueiredo/sergio-figueiredo/blob/main/projetos/esposas-literarias/README.en.md"><img width="32%"
+   alt="Esposas Literárias, live — a book club platform: a Cloudflare Worker on D1, a native iPhone app, a native Android app and a web app. Open the case study."
+   src="https://raw.githubusercontent.com/sergio-figueiredo/sergio-figueiredo/output/projeto-esposas-literarias.svg"/></a>
+<a href="https://github.com/sergio-figueiredo/homelab"><img width="32%"
+   alt="homelab — Proxmox with infrastructure as code, OpenShift, Kafka and GitOps."
+   src="https://raw.githubusercontent.com/sergio-figueiredo/sergio-figueiredo/output/projeto-homelab.svg"/></a>
+<a href="https://github.com/sergio-figueiredo/AD221-apps"><img width="32%"
+   alt="Red Hat AD221, DO288 and DO180 — cloud-native integration and OpenShift."
+   src="https://raw.githubusercontent.com/sergio-figueiredo/sergio-figueiredo/output/projeto-red-hat.svg"/></a>
+</p>
 
-[esposasliterarias.com](https://esposasliterarias.com) · [homelab](https://github.com/sergio-figueiredo/homelab) · [AD221](https://github.com/sergio-figueiredo/AD221-apps) · [DO288](https://github.com/sergio-figueiredo/DO288-apps) · [DO180](https://github.com/sergio-figueiredo/DO180-apps)
+[Esposas Literárias: the case study](https://github.com/sergio-figueiredo/sergio-figueiredo/blob/main/projetos/esposas-literarias/README.en.md) · [esposasliterarias.com](https://esposasliterarias.com) · [homelab](https://github.com/sergio-figueiredo/homelab) · [AD221](https://github.com/sergio-figueiredo/AD221-apps) · [DO288](https://github.com/sergio-figueiredo/DO288-apps) · [DO180](https://github.com/sergio-figueiredo/DO180-apps)
 
 > Most of what I build is microservice architecture for internal systems, and it lives in
 > private GitLab. What's here is what I can show.
